@@ -2,7 +2,7 @@
 
 A jointed, wheeled robot shaped like a snake, built to look into places that are hard for people to reach. Final year **team project**, 2026. **Status: assembled and in testing.**
 
-**My role:** depth estimation and object identification.
+**My role:** depth estimation and object identification, plus my own version of the controller and dashboard.
 
 ![Snake robot over a rock](images/sn1.jpg)
 
@@ -23,14 +23,16 @@ A jointed, wheeled robot shaped like a snake, built to look into places that are
 | BTS7960 | Drives the wheel motors |
 | PCA9685 | Drives the servos |
 
-The controller is designed to stop the motors if it hears nothing for half a second, and to slow to zero before reversing.
+My controller version is designed to stop the motors if it hears nothing for half a second, and to slow to zero before reversing.
 
 ## My role in the team
 
-The robot was built by a team. I work on its vision:
+The robot was built by a team. My main work is its vision:
 
 - **Depth estimation:** judging how far away obstacles are, from the camera feed
 - **Object identification:** recognising what the camera sees, using YOLO
+
+I also built a version of the ESP32 controller and laptop dashboard. My teammates made their own as well.
 
 ![On uneven stones](images/sn2.jpg)
 
