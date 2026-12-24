@@ -1,6 +1,8 @@
 # Snake Robot
 
-A jointed, wheeled robot shaped like a snake, built to look into places that are hard for people to reach. Final year team project, 2026. **Status: assembled and in testing.**
+A jointed, wheeled robot shaped like a snake, built to look into places that are hard for people to reach. Final year **team project**, 2026. **Status: assembled and in testing.**
+
+**My role:** depth estimation and object identification.
 
 ![Snake robot over a rock](images/sn1.jpg)
 
@@ -23,9 +25,12 @@ A jointed, wheeled robot shaped like a snake, built to look into places that are
 
 The controller is designed to stop the motors if it hears nothing for half a second, and to slow to zero before reversing.
 
-## My part
+## My role in the team
 
-The vision system, the robot controller and the control dashboard.
+The robot was built by a team. I work on its vision:
+
+- **Depth estimation:** judging how far away obstacles are, from the camera feed
+- **Object identification:** recognising what the camera sees, using YOLO
 
 ![On uneven stones](images/sn2.jpg)
 
